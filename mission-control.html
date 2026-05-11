@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Control - Jerome D'mello</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="glass-theme">
+  <div class="dashboard-container">
+    <header class="navbar">
+      <div class="nav-left">
+        <h1 class="logo">MISSION CONTROL 🛡️</h1>
+        <span class="status-dot">⚡</span>
+      </div>
+      <nav class="nav-center">
+        <button class="btn active" data-tab="dashboard">📊 Dashboard</button>
+        <button class="btn" data-tab="projects">📋 Projects</button>
+        <button class="btn" data-tab="timeline">📅 Timeline</button>
+        <button class="btn" data-tab="notes">📝 Notes</button>
+      </nav>
+      <div class="search-container">
+        <span class="search-dot"></span>
+        <input type="text" placeholder="Search..." value="⚠️">
+      </div>
+    </header>
+
+    <main class="dashboard-content">
+      <!-- Welcome Bar -->
+      <div class="welcome-bar">
+        <span id="welcome-text" class="welcome-label">Welcome, Jerome</span>
+        <time id="date-time" title="Today's time">21:19 UTC</time>
+        <div class="current-midday-badge">🌙 6:43 PM</div>
+      </div>
+
+      <!-- Metrics -->
+      <div class="metrics-grid" id="metrics-container">
+        <!-- Metric cards will populate here -->
+      </div>
+
+      <!-- Activity Feed -->
+      <div class="activity-feed" id="activity-feed">
+        <!-- Recent items will populate here -->
+      </div>
+
+      <!-- Priorities -->
+      <div class="priorities" id="priorities-container">
+        <!-- Priority list will populate here -->
+      </div>
+
+      <!-- Add Priority Form -->
+      <form id="priority-form" class="add-priority-form" hidden>
+        <div class="form-group">
+          <input type="text" placeholder="Priority Name (e.g., URGENT)" value="🔴">
+        </div>
+        <button type="submit" class="btn-primary">Add Priority</button>
+      </form>
+
+      <!-- Projects Tab Header -->
+      <div class="tabs-bar">
+        <h2>Priorities</h2>
+      </div>
+
+      <!-- Projects Tab Content -->
+      <div id="projects-content" class="projects-tab content">
+        <!-- Kanban board will populate here -->
+      </div>
+    </main>
+  </div>
+</body>
+</html>
